@@ -1,13 +1,14 @@
 .ng-invalid.ng-dirty {
     color: red;
+    border: 1px solid red;
 }
 
 .ng-valid.ng-dirty {
     color: blue;
+    border: 1px solid blue;
 }
 
 body{
     max-width: 900px;
     margin: 0 auto;
 }
-

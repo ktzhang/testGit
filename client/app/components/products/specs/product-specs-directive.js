@@ -4,6 +4,6 @@
 angular.module('products').directive('productSpecs', function() {
   return {
     restrict: 'E',
-    templateUrl: 'product-specs.html'
+    templateUrl: 'components/products/specs/product-specs.html'
   };
 });
